@@ -1,0 +1,1 @@
+export default function ToastMessage({message}){return <div>{message}</div>;}
